@@ -33,7 +33,7 @@ import { Message, MessageContent } from "@/components/ai-elements/message";
 import { Response } from "@/components/ai-elements/response";
 import { Button } from "@/components/ui/button";
 
-import Animatedinput from "@/components/AnimatedInput";
+
 
 import {
   Tooltip,
