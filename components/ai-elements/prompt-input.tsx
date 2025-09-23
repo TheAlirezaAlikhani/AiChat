@@ -434,7 +434,7 @@ export const PromptInput = ({
       />
       <form
         className={cn(
-          "w-full divide-y items-center justify-between flex overflow-hidden rounded-xl border bg-background shadow-sm",
+          "w-full items-center justify-between flex overflow-hidden rounded-3xl border bg-background shadow-sm",
           className
         )}
         onSubmit={handleSubmit}
